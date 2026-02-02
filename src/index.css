@@ -1,0 +1,104 @@
+:root {
+  /* Rafeeq-inspired Palette */
+  --primary: #9719B9; /* Seance - Main Brand Color */
+  --primary-hover: #7A1296;
+  --secondary: #521064; /* Scarlet Gum - Deep Purple */
+  --accent: #FFC312; /* Gold for Rewards/Game elements */
+  --text-main: #2F3542;
+  --text-light: #747d8c;
+  --bg-body: #F1F2F6;
+  --bg-card: #FFFFFF;
+  --radius: 20px;
+  --shadow: 0 8px 20px rgba(151, 25, 185, 0.1);
+  --font-family: 'Outfit', 'Inter', system-ui, sans-serif;
+}
+
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+  -webkit-font-smoothing: antialiased;
+}
+
+body {
+  font-family: var(--font-family);
+  background-color: var(--bg-body);
+  color: var(--text-main);
+  overflow-x: hidden;
+  min-height: 100vh;
+}
+
+/* Utilities */
+.container {
+  max-width: 480px; /* Mobile-first view */
+  margin: 0 auto;
+  min-height: 100vh;
+  background-color: var(--bg-body);
+  position: relative;
+  box-shadow: 0 0 50px rgba(0,0,0,0.1);
+  display: flex;
+  flex-direction: column;
+}
+
+.btn {
+  background: var(--primary);
+  color: white;
+  border: none;
+  padding: 14px 28px;
+  border-radius: var(--radius);
+  font-weight: 700;
+  cursor: pointer;
+  transition: all 0.2s;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  box-shadow: 0 4px 10px rgba(151, 25, 185, 0.3);
+}
+
+.btn:active {
+  transform: scale(0.96);
+}
+
+.btn-secondary {
+  background: white;
+  color: var(--primary);
+  border: 2px solid var(--primary);
+  box-shadow: none;
+}
+
+.card {
+  background: var(--bg-card);
+  padding: 20px;
+  border-radius: var(--radius);
+  box-shadow: 0 4px 15px rgba(0,0,0,0.05);
+  margin-bottom: 16px;
+  border: 1px solid rgba(0,0,0,0.02);
+}
+
+/* Typography */
+h1, h2, h3 {
+  font-weight: 800;
+  letter-spacing: -0.5px;
+  color: var(--secondary);
+}
+
+.text-accent {
+  color: var(--primary);
+}
+
+.text-sm {
+  font-size: 0.875rem;
+  color: var(--text-light);
+}
+
+/* Animations */
+@keyframes pop {
+  0% { transform: scale(1); }
+  50% { transform: scale(1.05); }
+  100% { transform: scale(1); }
+}
+
+.animate-pop {
+  animation: pop 0.3s ease;
+}
